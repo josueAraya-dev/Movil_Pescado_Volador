@@ -36,11 +36,11 @@ ion-tab-bar {
   --background: var(--superficie);
   --border: 1px solid var(--borde);
   --color: var(--texto-sec);
-  --color-selected: var(--texto);
+  --color-selected: var(--c-primario-texto);
 }
 
 ion-tab-button.tab-selected {
-  --background: var(--badge-neutro-fondo);
+  --background: var(--c-primario-suave);
   font-weight: 700;
 }
 

@@ -30,7 +30,6 @@
               type="email"
               inputmode="email"
               autocomplete="username"
-              helper-text="admin@example.com · cajero@example.com · bodeguero@example.com"
               :error-text="errores.email?.[0]"
             />
 
@@ -42,7 +41,6 @@
               label-placement="stacked"
               type="password"
               autocomplete="current-password"
-              helper-text="Usuarios de prueba: contraseña “password”."
               :error-text="errores.password?.[0]"
             >
               <ion-input-password-toggle slot="end" />
